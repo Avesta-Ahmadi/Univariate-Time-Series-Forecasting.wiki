@@ -2,7 +2,7 @@
 
 Univariate time series forecasting using classical methods and deep learning approaches have been performed. In this code the results of time series forecasting for 12 different datasets have been collected. One-step ahead recursive forecasting have been used on each one of them as a univariate time series forecasting problem. The collected data has been plotted based on metrics used. RMSE (root mean squared error) and MSLE (mean logarithmic squared error) have been used as our metrics for comparison.
 
-List of approaches:
+List of algorithms:
 
     classical methods such as SARIMA or ARIMA
     Multilayar Perceptron (MLP)
