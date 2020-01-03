@@ -2,8 +2,6 @@ LSTM (Long-Short Term Memory) cells are designed to memorize and capture long-te
 
 ![Screenshot from 2020-01-02 18-30-40](https://user-images.githubusercontent.com/58798680/71704259-20602800-2d8e-11ea-828d-5fd6b0358549.png)
 
-![NN_fig18](https://user-images.githubusercontent.com/58798680/71704434-49cd8380-2d8f-11ea-8ca5-1e839dce7314.png)
-
 The memory and output from current block will be passed to the next block in the same layer. Likewise, the output from this layer will be passed to the next hidden layer.
 
 In this approach unidirectional LSTM layer or a unidirectional stacked LSTM network (where few layers of LSTM will stack on top of each other) have been used. Input and output data will be generated same as MLP model. Hyper parameters will be adjusted for each particular time series data.
@@ -11,7 +9,7 @@ In this approach unidirectional LSTM layer or a unidirectional stacked LSTM netw
 
 As another approach, Bidirectional LSTMs have been utilized for sequence modelling. In this algorithm, each layer of LSTM has a forward pass and a backward pass which are completely independent of each other. The combination of these two passes will be passed to the next  layer. This combination can be addition, multiplication or averaging. Bidirectional layers can be stacked on top of each other to from a stacked bidirectional LSTM network. The following graph demonstrates the structure of bidirectional layer. 
 
-![Screenshot from 2020-01-02 16-41-03](https://user-images.githubusercontent.com/58798680/71701517-b724e880-2d7e-11ea-84e5-0f8ed4e97f3f.png)
+![NN_fig18](https://user-images.githubusercontent.com/58798680/71704434-49cd8380-2d8f-11ea-8ca5-1e839dce7314.png)
 
 For more information on bidirectional layers, following references can be helpful:
 
