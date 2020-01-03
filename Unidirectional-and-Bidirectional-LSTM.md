@@ -2,6 +2,8 @@ LSTM (Long-Short Term Memory) cells are designed to memorize and capture long-te
 
 ![Screenshot from 2020-01-02 18-30-40](https://user-images.githubusercontent.com/58798680/71704259-20602800-2d8e-11ea-828d-5fd6b0358549.png)
 
+![NN_fig18](https://user-images.githubusercontent.com/58798680/71704434-49cd8380-2d8f-11ea-8ca5-1e839dce7314.png)
+
 The memory and output from current block will be passed to the next block in the same layer. Likewise, the output from this layer will be passed to the next hidden layer.
 
 In this approach unidirectional LSTM layer or a unidirectional stacked LSTM network (where few layers of LSTM will stack on top of each other) have been used. Input and output data will be generated same as MLP model. Hyper parameters will be adjusted for each particular time series data.
