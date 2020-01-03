@@ -11,7 +11,9 @@ As another approach, Bidirectional LSTMs have been utilized for sequence modelli
 
 ![NN_fig18](https://user-images.githubusercontent.com/58798680/71704434-49cd8380-2d8f-11ea-8ca5-1e839dce7314.png)
 
-For more information on bidirectional layers, following references can be helpful:
+The graph is taken from: Cui, Zhiyong, Ruimin Ke, and Yinhai Wang. "Deep bidirectional and unidirectional LSTM recurrent neural network for network-wide traffic speed prediction." arXiv preprint arXiv:1801.02143 (2018).
+
+Also, for more information on bidirectional layers, following references can be helpful:
 
 Schuster, Mike, and Kuldip K. Paliwal. "Bidirectional recurrent neural networks." Signal Processing, IEEE Transactions on 45.11 (1997): 2673-2681.2. Awni Hannun, Carl Case, Jared Casper, Bryan Catanzaro, Greg Diamos, Erich Elsen, Ryan
 
