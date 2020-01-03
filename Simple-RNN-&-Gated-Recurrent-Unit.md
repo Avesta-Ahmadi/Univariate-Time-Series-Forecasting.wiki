@@ -1,1 +1,5 @@
+Simple RNN unit has been used as another approach in memory based networks. In the simple RNN approach, each block in the hidden layer will pass its value to the next block in the same layer and also to the next hidden layer. The schematic of a RNN layer is demonstrated in the following graph.
+
 ![Screenshot from 2020-01-02 18-46-50](https://user-images.githubusercontent.com/58798680/71704636-45ee3100-2d90-11ea-94da-9d7a6d644ecf.png)
+
+Source: http://colah.github.io/posts/2015-08-Understanding-LSTMs/
