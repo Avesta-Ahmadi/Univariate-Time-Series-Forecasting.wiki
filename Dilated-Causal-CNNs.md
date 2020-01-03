@@ -18,3 +18,5 @@ Dilated convolution:
 
 Source: Oord, et al. WaveNet: A Generative Model for Raw Audio. ArXiv.org, 19 Sept. 2016,
 arxiv.org/abs/1609.03499.
+
+The concept of dilated causal convolutions will be used in the wavenet and seriesnet structure.
