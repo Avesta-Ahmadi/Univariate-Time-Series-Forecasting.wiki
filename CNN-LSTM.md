@@ -5,3 +5,5 @@ Number of features is determined by number of features in time series. if it is 
 The schematic of a CNN-LSTM network is as follows: 
 
 ![NN_fig19](https://user-images.githubusercontent.com/58798680/71704534-d8da9b80-2d8f-11ea-85f2-134ac846aaeb.png)
+
+Source: https://towardsdatascience.com/get-started-with-using-cnn-lstm-for-forecasting-6f0f4dde5826
