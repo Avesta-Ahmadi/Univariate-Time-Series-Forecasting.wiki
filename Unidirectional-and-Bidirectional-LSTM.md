@@ -1,4 +1,6 @@
-LSTM (Long-Short Term Memory) cells are designed to memorize and capture long-term dependencies of data. Hence, they can be seen as perfect tools for time series forecasting as they can take dependency of each time step on its previous ones. The structure and more detailed information on LSTM networks can be found at https://colah.github.io/posts/2015-08-Understanding-LSTMs/. 
+LSTM (Long-Short Term Memory) cells are designed to memorize and capture long-term dependencies of data. Hence, they can be seen as perfect tools for time series forecasting as they can take dependency of each time step on its previous ones. The structure and more detailed information on LSTM networks can be found at https://colah.github.io/posts/2015-08-Understanding-LSTMs/. Following graph represents the schematic of a LSTM cell taken from https://medium.com/mlreview/understanding-lstm-and-its-diagrams-37e2f46f1714.
+
+![Screenshot from 2020-01-02 18-30-40](https://user-images.githubusercontent.com/58798680/71704259-20602800-2d8e-11ea-828d-5fd6b0358549.png)
 
 In this approach unidirectional LSTM layer or a unidirectional stacked LSTM network (where few layers of LSTM will stack on top of each other) have been used. Input and output data will be generated same as MLP model. Hyper parameters will be adjusted for each particular time series data.
 
